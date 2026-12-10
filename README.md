@@ -24,7 +24,7 @@ Integrarme a una empresa o equipo innovador donde pueda aplicar mis conocimiento
 ---
 
 ## 📚 Formación académica  
-- **Licenciatura en Ciencia de Datos** – [Universidad X].
+- **Licenciatura en Ciencia de Datos** – [Universidad siglo XXI].
 - **Formación previa en Ciencias de la Ingeniería**  
 
 ---
