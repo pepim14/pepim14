@@ -3,7 +3,7 @@
 **Data Analyst | Licenciado en Ciencia de Datos** (Universidad Siglo XXI)\
 Santiago del Estero, Argentina
 
-Trabajo como Data Analyst y asesor de datos en [AutoScraping](https://github.com/autoscraping). Tengo formación previa en Ingeniería Civil, experiencia en fiscalización de empresas agrarias y un pasado como jugador profesional de básquet, que me enseñó a trabajar en equipo.
+Trabajo como Data Analyst y asesor de datos en AutoScraping. Tengo formación previa en Ingeniería Civil, experiencia en fiscalización de empresas agrarias y un pasado como jugador profesional de básquet, que me enseñó a trabajar en equipo.
 
 ## 💼 Experiencia
 
