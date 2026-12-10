@@ -2,7 +2,7 @@
 
 # 👋 Hola, soy Francisco  
 
-🎓 Cursando las últimas  materias de la **Licenciatura en Ciencia de Datos**.  
+🎓 **Licenciado en Ciencia de Datos**.  
 ⚙️ Formación basica en **ingeniería civil** y experiencia en **fiscalización de empresas agrarias**.  
 🏀 Ex jugador profesional de **básquet**, lo que me brindó habilidades blandas como **trabajo en equipo, disciplina y liderazgo**.  
 📊 Apasionado por aplicar buscar **soluciones fundamentadas en datos**.  
@@ -24,7 +24,7 @@ Integrarme a una empresa o equipo innovador donde pueda aplicar mis conocimiento
 ---
 
 ## 📚 Formación académica  
-- **Licenciatura en Ciencia de Datos** – [Universidad X] (en curso, últimas 5 materias)  
+- **Licenciatura en Ciencia de Datos** – [Universidad X].
 - **Formación previa en Ciencias de la Ingeniería**  
 
 ---
