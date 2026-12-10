@@ -1,52 +1,31 @@
-# About me.
+# Hola, soy Francisco Molinari 👋
 
-# 👋 Hola, soy Francisco  
+**Data Analyst | Licenciado en Ciencia de Datos** (Universidad Siglo XXI)
+Santiago del Estero, Argentina
 
-🎓 **Licenciado en Ciencia de Datos**.  
-⚙️ Formación basica en **ingeniería civil** y experiencia en **fiscalización de empresas agrarias**.  
-🏀 Ex jugador profesional de **básquet**, lo que me brindó habilidades blandas como **trabajo en equipo, disciplina y liderazgo**.  
-📊 Apasionado por aplicar buscar **soluciones fundamentadas en datos**.  
+Trabajo como Data Analyst y asesor de datos en [AutoScraping](https://github.com/autoscraping). Tengo formación previa en Ingeniería Civil, experiencia en fiscalización de empresas agrarias y un pasado como jugador profesional de básquet, que me enseñó a trabajar en equipo.
 
----
+## 💼 Experiencia
 
-## 🚀 Objetivo profesional  
-Integrarme a una empresa o equipo innovador donde pueda aplicar mis conocimientos técnicos y experiencia, aportando soluciones prácticas y orientadas a los datos.  
+**Data Analyst y asesor de datos, AutoScraping** (2025 a la actualidad)
+- Preprocesamiento, procesamiento y consolidación de datos
+- Creación de tableros dinámicos
+- Asesoramiento en proyectos pequeños e investigación del estado del arte
+- Temáticas: generación de leads, datos electorales, datos demográficos y fake news (proyectos confidenciales)
 
----
+**Fiscalización de empresas agrarias, Gregard S.A.** (2016 a 2021)
 
-## 🛠️ Habilidades  
-- **Lenguajes y herramientas:** Python, Pandas, NumPy, Scikit-learn, SQL  
-- **Machine Learning:** Modelos supervisados y no supervisados, validación y métricas  
-- **Data Visualization:** Matplotlib, Seaborn, Plotly  
-- **Soft Skills:** Liderazgo, trabajo en equipo, comunicación efectiva  
-- **Idiomas:** Español (nativo), Inglés (B2)  
+## 🛠️ Herramientas
 
----
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn, Selenium, Streamlit
+- **Datos y visualización:** Power BI, SQL (consultas básicas)
+- **Otras:** Git (básico), C++ (interpretación de código), AutoCAD
+- **Idiomas:** español (nativo), inglés (B2)
 
-## 📚 Formación académica  
-- **Licenciatura en Ciencia de Datos** – [Universidad siglo XXI].
-- **Formación previa en Ciencias de la Ingeniería**  
+## 🌟 Proyecto destacado
 
----
+[**Limpieza y análisis exploratorio de datos vitivinícolas**](https://github.com/pepim14/winemag-data130): app en Streamlit sobre unas 130.000 reseñas de vinos.
 
-## 💼 Experiencia laboral y voluntariado  
-- **Fiscalización de empresas agrarias** – [Organismo/Empresa]  
-- **Voluntariados** en proyectos sociales y académicos orientados al análisis de datos  
+## 📫 Contacto
 
----
-
-## 🌟 Proyectos destacados  
-🔹 [Proyecto 1](#) – Análisis exploratorio de datos vitivinícolas para exportación  
-🔹 [Proyecto 2](#) – Dashboard interactivo en Streamlit para análisis de vinos argentinos  
-
----
-
-## 📫 Contacto  
-- ✉️  
-- 🔗 [LinkedIn](https://www.linkedin.com/in/tu-perfil)  
-- 💻 [GitHub](https://github.com/tu-usuario)  
-
----
-
-✨ *“Los datos cuentan una historia: mi objetivo es interpretarla para crear soluciones fundamentadas y útiles.”*  
-
+[LinkedIn](https://www.linkedin.com/in/francisco-molinari-ab267a35b/)
